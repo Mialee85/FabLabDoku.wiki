@@ -2,12 +2,12 @@
 
 ## Design
 The task for this week was designing a circuit with an Arduino, that was able to control three different colored LED with a maximum of two buttons. I came up with the solution, that pressing one of the buttons would light one LED each and pressing them closely after each other would light the third LED.
-Next to the obvious parts, there were also some resistors needed for this. 2x 10k Ohm ones for the pulldown and 3x 220 $\ohm$ for the LEDs. The 10k Ohm resistors are usual components for pull-down switches to make sure that there is a defined input at the Arduino board when the switch isn't pressed. For the LED resistors, there was some calculation needed. The voltage used from the Arduino is 5V and the LED needs about 2V with a current of 20 mA. So the voltage had to be dropped by 3V (5 - 2). According to Ohm's law $R = \frac{V}{I}$, this results to 150 Ohm. The 220 Ohm resistors were available as it just reduces the brightness of the lED if a slightly bigger resistor is used.
+Next to the obvious parts, there were also some resistors needed for this. 2x 10k$\ohm$ ones for the pulldown and 3x 220$\ohm$ for the LEDs. The 10k$\ohm$ resistors are usual components for pull-down switches to make sure that there is a defined input at the Arduino board when the switch isn't pressed. For the LED resistors, there was some calculation needed. The voltage used from the Arduino is $5V$ and the LED needs about $2V$ with a current of $20 mA$. So the voltage had to be dropped by $5V-2V=3V$. According to Ohm's law $R = \frac{V}{I}$, this calculates to 150$\ohm$. The 220$\ohm$ resistors were available as it just reduces the brightness of the LED if a slightly bigger resistor is used.
 
 ## Material
 - Arduino
-- 2x 10k Ohm resistors
-- 3x 220 Ohm resistors
+- 2x 10k$\ohm$ resistors
+- 3x 220$\ohm$ resistors
 - 1 LED blue
 - 1 LED green
 - 1 LED yellow
