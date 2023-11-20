@@ -16,7 +16,7 @@ Finally here is a video of the breadboard and setup in action.
 - Left button pressed, then right one, lights up blue LED.
 - Left button pressed, lights up yellow LED to turn off the blue one.
 - Right button pressed, then left button, lights up blue LED.
-![Video](ArduinoVideo.mp4)
+![Video](ArduinoGIF.gif)
 
 ## Material
 - Arduino
