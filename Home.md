@@ -19,5 +19,3 @@ Background:
     - Various metalworking machines and tools
     - Autodesk Inventor
 - 3d printer at home: Anycubic i3 Mega (PLA printer)
-
-## See Wiki for further information and reports
