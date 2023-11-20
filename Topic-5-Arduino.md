@@ -4,9 +4,9 @@
 The task for this week was designing a circuit with an Arduino, that was able to control three different colored LED with a maximum of two buttons. I came up with the solution, that pressing one of the buttons would light one LED each and pressing them closely after each other would light the third LED.
 Next to the obvious parts, there were also some resistors needed for this. 2x $10k\ohm$ ones for the pulldown and 3x $220\ohm$ for the LEDs. The $10k\ohm$ resistors are usual components for pull-down switches to make sure that there is a defined input at the Arduino board when the switch isn't pressed. For the LED resistors, there was some calculation needed. The voltage used from the Arduino is $5V$ and the LED needs about $2V$ with a current of $20 mA$. So the voltage had to be dropped by $5V-2V=3V$. According to Ohm's law $R = \frac{V}{I}$, this calculates to $150\ohm$. The $220\ohm$ resistors were available as it just reduces the brightness of the LED if a slightly bigger resistor is used.
 
-The components were put into place according to this diagram:
+The components were put into place according to the following diagram and the code was written and uploaded to the Arduino. The code first defines the ports of the Arduino. In the setup part the pins were defined as either input (buttons) or output (LEDs). And then there is a constant loop, waiting for one of the buttons to be pressed. If after the next second the other button was pressed as well then the blue LED lights up, otherwise either the yellow or green one lights up depending on which button was pressed.
 
-![Schematics]{ArduinoTinkercad.png}
+![Schematics](ArduinoTinkercad.png)
 
 ## Material
 - Arduino
@@ -52,12 +52,11 @@ The components were put into place according to this diagram:
             LED(portLEDGruen);
         }
     }
-}
 
-void LED(int port){
-    digitalWrite(portLEDGruen, LOW);
-    digitalWrite(portLEDBlau, LOW);
-    digitalWrite(portLEDGelb, LOW);
-    digitalWrite(port, HIGH);
-    delay(2000);
-}
+    void LED(int port){
+        digitalWrite(portLEDGruen, LOW);
+        digitalWrite(portLEDBlau, LOW);
+        digitalWrite(portLEDGelb, LOW);
+        digitalWrite(port, HIGH);
+        delay(2000);
+    }
