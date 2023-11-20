@@ -8,6 +8,16 @@ The components were put into place according to the following diagram and the co
 
 ![Schematics](ArduinoTinkercad.png)
 
+## Video
+Finally here is a video of the breadboard and setup in action.
+- Reset of the Arduino, turning off all lights.
+- Left button pressed, lights up yellow LED.
+- Right button pressed, lights up green LED.
+- Left button pressed, then right one, lights up blue LED.
+- Left button pressed, lights up yellow LED to turn off the blue one.
+- Right button pressed, then left button, lights up blue LED.
+![Video](ArduinoVideo.mp4)
+
 ## Material
 - Arduino
 - 2x 10k$\ohm$ resistors
