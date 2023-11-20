@@ -29,5 +29,7 @@ Right now I'm planning 6 stages for the box.
 - Wires
 - PCB for LED, resistors and servo motor
 
-[[^Link]]: https://www.instructables.com/3D-Printed-Electronic-Puzzle-Box/
+
+[^Link]: https://www.instructables.com/3D-Printed-Electronic-Puzzle-Box/
+
 [^BOM]: Bill of Materials
