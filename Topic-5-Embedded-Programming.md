@@ -37,36 +37,37 @@ Finally here is a video of the breadboard and setup in action.
     const int portLEDGelb = 4;
 
     void setup() {
-    pinMode(portButton1, INPUT);
-    pinMode(portButton2, INPUT);
-    pinMode(portLEDGruen, OUTPUT);
-    pinMode(portLEDBlau, OUTPUT);
-    pinMode(portLEDGelb, OUTPUT);
+        pinMode(portButton1, INPUT);
+        pinMode(portButton2, INPUT);
+        pinMode(portLEDGruen, OUTPUT);
+        pinMode(portLEDBlau, OUTPUT);
+        pinMode(portLEDGelb, OUTPUT);
     }
 
     void loop() {
-    if (digitalRead(portButton1)){
-        delay(1000);
-        if (digitalRead(portButton2)){
-            LED(portLEDBlau);
-        } else {
-            LED(portLEDGelb);
-        }
-    }
-
-    if (digitalRead(portButton2)){
-        delay(1000);
         if (digitalRead(portButton1)){
-            LED(portLEDBlau);
-        } else {
-            LED(portLEDGruen);
+            delay(1000);
+            if (digitalRead(portButton2)){
+                LED(portLEDBlau);
+            } else {
+                LED(portLEDGelb);
+            }
         }
-    }
 
-    void LED(int port){
-        digitalWrite(portLEDGruen, LOW);
-        digitalWrite(portLEDBlau, LOW);
-        digitalWrite(portLEDGelb, LOW);
-        digitalWrite(port, HIGH);
-        delay(2000);
+        if (digitalRead(portButton2)){
+            delay(1000);
+            if (digitalRead(portButton1)){
+                LED(portLEDBlau);
+            } else {
+                LED(portLEDGruen);
+            }
+        }
+
+        void LED(int port){
+            digitalWrite(portLEDGruen, LOW);
+            digitalWrite(portLEDBlau, LOW);
+            digitalWrite(portLEDGelb, LOW);
+            digitalWrite(port, HIGH);
+            delay(2000);
+        }
     }
