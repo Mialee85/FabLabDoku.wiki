@@ -14,8 +14,6 @@ Right now I'm planning 6 stages for the box.
 5. Find the clue how to convert letters to numbers (mobile phone e.g. B = 22, P = 7, Y = 999)
 6. Type in the code on a keypad to start a servo motor, which releases the final drawer with a small price.
 
-## Design of the puzzle box project
-
 ## BOM
 - 1 sheet 10 mm plywood (Frame)
 - 1 sheet 5 mm plywood (Drawers and prizes)
