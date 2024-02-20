@@ -5,8 +5,10 @@ The idea for a puzzlebox came a one of two ideas at the start and I designed a c
 ![1st iteration of the puzzlebox](Final_1st_try.png)
 
 ## Iterations
-During the project of the eighth topic I decided to work things out on a breadboard and set for the specifics.
+During the project of the eighth topic I decided to work things out on a breadboard and set things for specifics. Given that the ATTiny1614 only has 10 usable pins I quickly had to scrape the initial ideas of multiple LEDs and a keypad. Using an LED ring instead of separate LEDS freed up lots of pins, as did using a display with an I2C port instead of connecting it directly. The changes appeared gradually to the point the PCB was finalized.
 
+From there I designed a 30x20x10 cm large box and placed parts so they won't interfere with each other and moving parts weren't close to cables. After a first test build some small changes, like increased tolerances, were added so that the box could be made.
+![Build version](Final_last_iteration.png)
 
 ## BOM
 - PCB from week 8
