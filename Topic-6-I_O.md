@@ -3,7 +3,7 @@
 ## Design
 During a consecutive week in electronics we were tasked with designing a new circuit with contains a digital and analog input as well as using two different outputs where at least one uses a library.
 
-I designed a board with a button as the digital input, and a 1k$/ohm$ resistor as a pulldown. And a potentiometer as an analog input. The button controls the pixel ring, cycling it through various states ( red, blue, green, off), while the current passed by the potentiometer to the analog input gets transformed to an angle for the servo motor.
+I designed a board with a button as the digital input, and a 1k $\ohm$ resistor as a pulldown. And a potentiometer as an analog input. The button controls the pixel ring, cycling it through various states ( red, blue, green, off), while the current passed by the potentiometer to the analog input gets transformed to an angle for the servo motor.
 ![Schematics](I_O_Tinkercad.png)
 
 ## Material
